@@ -1,0 +1,27 @@
+# Sistema de Control de Acceso Campus - NFC
+# Prerequisites: Python 3.11+
+
+# Core Database
+psycopg2-binary==2.9.9
+
+# Environment Configuration
+python-dotenv==1.0.0
+
+# Image Processing
+Pillow==10.1.0
+
+# Data Analysis and Visualization (Optional - for dashboard)
+matplotlib==3.8.2
+pandas==2.1.3
+seaborn==0.13.0
+
+# NFC Reading (Optional - depends on your hardware)
+# pyserial==3.5
+# nfcpy==1.0.4
+
+# Development and Testing (Optional)
+# pytest==7.4.3
+# pytest-cov==4.1.0
+# black==23.12.0
+
+# Note: Tkinter comes pre-installed with Python on most systems
